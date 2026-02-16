@@ -1,0 +1,11 @@
+@Sis.Venta_HostAddress = http://localhost:5136
+
+GET {{Sis.Venta_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{Sis.Venta_HostAddress}}/api/Test
+Accept: application/json
+
+###

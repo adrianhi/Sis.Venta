@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "Sis.Venta.Controllers.TestController",
+    "Method": "Check",
+    "RelativePath": "api/Test",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
